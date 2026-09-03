@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SIGMA TECH | Sustainability & Social Impact</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7f5;
+    color: #1f2937;
+}
+
+/* Navbar */
+nav {
+    background: #166534;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Hero */
+.hero {
+    padding: 70px 7%;
+    background: linear-gradient(120deg, #dcfce7, #f0fdf4);
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #14532d;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Main */
+.container {
+    width: 86%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.section-title {
+    margin-bottom: 20px;
+    color: #14532d;
+}
+
+/* Statistics */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.stat-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #16a34a;
+    margin-top: 10px;
+}
+
+/* Features */
+.features {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.feature {
+    text-align: center;
+}
+
+.feature h3 {
+    color: #166534;
+    margin-bottom: 8px;
+}
+
+/* Form */
+.form-box {
+    background: white;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+/* Reports */
+.reports {
+    margin-top: 40px;
+}
+
+.report {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 13px;
+}
+
+.verified {
+    background: #dcfce7;
+    color: #166534;
+}
+
+/* Reward */
+.reward {
+    margin-top: 40px;
+    background: #14532d;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.progress {
+    background: #d1fae5;
+    height: 15px;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+
+.progress-bar {
+    width: 65%;
+    height: 100%;
+    background: #22c55e;
+    border-radius: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    background: #14532d;
+    color: white;
+}
+
+/* Mobile */
+@media(max-width: 800px) {
+
+    .stats,
+    .features {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+@media(max-width: 500px) {
+
+    .stats,
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">🌱 SIGMA TECH</div>
+
+    <div>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#report">Report</a>
+        <a href="#impact">Impact</a>
+    </div>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Build a Greener Community</h1>
+
+    <p>
+        Report sustainability problems, participate in green activities,
+        track your impact and help create a cleaner and better community.
+    </p>
+
+    <button class="btn" onclick="scrollToReport()">
+        Report an Issue
+    </button>
+</section>
+
+
+<!-- DASHBOARD -->
+<div class="container" id="dashboard">
+
+    <h2 class="section-title">
+        Community Impact Dashboard
+    </h2>
+
+    <div class="stats">
+
+        <div class="card">
+            <p>Issues Reported</p>
+            <div class="stat-number" id="issues">128</div>
+        </div>
+
+        <div class="card">
+            <p>Green Actions</p>
+            <div class="stat-number" id="actions">342</div>
+        </div>
+
+        <div class="card">
+            <p>Waste Collected</p>
+            <div class="stat-number">1.8T</div>
+        </div>
+
+        <div class="card">
+            <p>Community Points</p>
+            <div class="stat-number" id="points">2450</div>
+        </div>
+
+    </div>
+
+
+    <!-- FEATURES -->
+    <div class="features">
+
+        <div class="card feature">
+            <h3>📢 Report</h3>
+            <p>Report waste and pollution problems.</p>
+        </div>
+
+        <div class="card feature">
+            <h3>🤝 Connect</h3>
+            <p>Connect citizens and organizations.</p>
+        </div>
+
+        <div class="card feature">
+            <h3>📊 Measure</h3>
+            <p>Measure environmental impact.</p>
+        </div>
+
+        <div class="card feature">
+            <h3>🏆 Reward</h3>
+            <p>Earn points and badges.</p>
+        </div>
+
+        <div class="card feature">
+            <h3>🚀 Scale</h3>
+            <p>Expand successful activities.</p>
+        </div>
+
+    </div>
+
+
+    <!-- REPORT FORM -->
+    <div class="form-box" id="report">
+
+        <h2 class="section-title">
+            Report a Sustainability Issue
+        </h2>
+
+        <form id="reportForm">
+
+            <label>Issue Type</label>
+
+            <select id="issueType" required>
+                <option value="">Select issue</option>
+                <option>Waste / Garbage</option>
+                <option>Water Pollution</option>
+                <option>Air Pollution</option>
+                <option>Plastic Waste</option>
+                <option>Other</option>
+            </select>
+
+
+            <label>Location</label>
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Enter location"
+                required
+            >
+
+
+            <label>Description</label>
+
+            <textarea
+                id="description"
+                placeholder="Describe the problem..."
+                required
+            ></textarea>
+
+
+            <button class="btn" type="submit">
+                Submit Report
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- REPORT LIST -->
+    <div class="reports">
+
+        <h2 class="section-title">
+            Recent Community Reports
+        </h2>
+
+        <div id="reportList">
+
+            <div class="card report">
+
+                <div>
+                    <b>Plastic Waste</b>
+                    <p>Near College Campus</p>
+                </div>
+
+                <span class="status verified">
+                    Verified
+                </span>
+
+            </div>
+
+
+            <div class="card report">
+
+                <div>
+                    <b>Garbage Dump</b>
+                    <p>Main Road</p>
+                </div>
+
+                <span class="status">
+                    Under Review
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- IMPACT -->
+    <div class="reward" id="impact">
+
+        <h2>🏆 Your Sustainability Impact</h2>
+
+        <p style="margin-top:10px;">
+            Keep participating in sustainable activities!
+        </p>
+
+        <h3 style="margin-top:20px;">
+            Level 3 — Green Champion
+        </h3>
+
+        <div class="progress">
+            <div class="progress-bar"></div>
+        </div>
+
+        <p style="margin-top:10px;">
+            650 / 1000 points to next level
+        </p>
+
+    </div>
+
+</div>
+
+
+<footer>
+    <p>© 2026 SIGMA TECH | Sustainability & Social Impact</p>
+    <p>BBD Northern India Institute of Technology</p>
+</footer>
+
+
+<script>
+
+/* Scroll to report section */
+
+function scrollToReport() {
+    document.getElementById("report").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+
+/* Submit report */
+
+document
+.getElementById("reportForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const type =
+        document.getElementById("issueType").value;
+
+    const location =
+        document.getElementById("location").value;
+
+    const description =
+        document.getElementById("description").value;
+
+
+    if (!type || !location || !description) {
+        alert("Please fill all fields.");
+        return;
+    }
+
+
+    /* Create new report */
+
+    const report =
+        document.createElement("div");
+
+    report.className = "card report";
+
+    report.innerHTML = `
+        <div>
+            <b>${type}</b>
+            <p>${location}</p>
+            <small>${description}</small>
+        </div>
+
+        <span class="status">
+            Under Review
+        </span>
+    `;
+
+
+    document
+        .getElementById("reportList")
+        .prepend(report);
+
+
+    /* Increase issue counter */
+
+    const issueCounter =
+        document.getElementById("issues");
+
+    issueCounter.textContent =
+        Number(issueCounter.textContent) + 1;
+
+
+    /* Add points */
+
+    const pointCounter =
+        document.getElementById("points");
+
+    pointCounter.textContent =
+        Number(pointCounter.textContent) + 10;
+
+
+    alert(
+        "Report submitted successfully! +10 community points."
+    );
+
+
+    document.getElementById("reportForm").reset();
+
+});
+
+</script>
+
+</body>
+</html>
